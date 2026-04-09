@@ -1,0 +1,32 @@
+{
+  "name": "csv-parser",
+  "sourceRoot": "libs/csv-parser/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/csv-parser",
+        "main": "libs/csv-parser/src/index.ts",
+        "tsConfig": "libs/csv-parser/tsconfig.lib.json",
+        "assets": []
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": ["libs/csv-parser/**/*.ts"]
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/libs/csv-parser"],
+      "options": {
+        "jestConfig": "libs/csv-parser/jest.config.ts"
+      }
+    }
+  },
+  "tags": ["scope:csv-parser", "type:lib"]
+}

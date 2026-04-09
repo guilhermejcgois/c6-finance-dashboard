@@ -1,0 +1,123 @@
+// Prisma schema — c6-finance-dashboard
+// Banco de dados: PostgreSQL
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../../node_modules/.prisma/client"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Enums ────────────────────────────────────────────────────────────────────
+
+enum FileType {
+  statement
+  invoice
+}
+
+enum TransactionSource {
+  statement
+  invoice
+}
+
+enum TransactionType {
+  credit
+  debit
+}
+
+enum MatchType {
+  prefix
+  contains
+  exact
+}
+
+// ─── Modelos ──────────────────────────────────────────────────────────────────
+
+model ImportFile {
+  id                String             @id @default(uuid())
+  filename          String             @db.VarChar(255)
+  type              FileType
+  sourceHash        String             @unique @db.VarChar(64)
+  uploadedAt        DateTime           @default(now())
+  transactions      Transaction[]
+  statementMetadata StatementMetadata?
+
+  @@map("import_files")
+}
+
+model StatementMetadata {
+  id           String     @id @default(uuid())
+  importFileId String     @unique
+  agency       String?    @db.VarChar(20)
+  account      String?    @db.VarChar(20)
+  generatedAt  DateTime?
+  periodStart  DateTime?  @db.Date
+  periodEnd    DateTime?  @db.Date
+  importFile   ImportFile @relation(fields: [importFileId], references: [id])
+
+  @@map("statement_metadata")
+}
+
+model Transaction {
+  id                  String                       @id @default(uuid())
+  importFileId        String
+  source              TransactionSource
+  date                DateTime                     @db.Date
+  accountingDate      DateTime?                    @db.Date
+  title               String?                      @db.VarChar(500)
+  description         String?                      @db.VarChar(500)
+  amount              Decimal                      @db.Decimal(12, 2)
+  type                TransactionType
+  balance             Decimal?                     @db.Decimal(12, 2)
+  cardLast4           String?                      @db.Char(4)
+  categoryAuto        String?                      @db.VarChar(255)
+  installmentCurrent  Int?                         @db.SmallInt
+  installmentTotal    Int?                         @db.SmallInt
+  amountUsd           Decimal?                     @db.Decimal(12, 2)
+  exchangeRate        Decimal?                     @db.Decimal(10, 4)
+  isInvoicePayment    Boolean                      @default(false)
+  isDuplicate         Boolean                      @default(false)
+  importFile          ImportFile                   @relation(fields: [importFileId], references: [id])
+  categoryOverride    TransactionCategoryOverride?
+
+  @@index([date])
+  @@index([importFileId])
+  @@index([cardLast4])
+  @@index([source])
+  @@index([isInvoicePayment])
+  @@index([isDuplicate])
+  @@map("transactions")
+}
+
+model Category {
+  id                String   @id @default(uuid())
+  name              String   @unique @db.VarChar(255)
+  parentCategoryIds String[]
+  createdAt         DateTime @default(now())
+
+  @@map("categories")
+}
+
+model CategoryRule {
+  id           String    @id @default(uuid())
+  pattern      String    @db.VarChar(255)
+  matchType    MatchType
+  categoryName String    @db.VarChar(255)
+  priority     Int       @default(0)
+  createdAt    DateTime  @default(now())
+
+  @@map("category_rules")
+}
+
+model TransactionCategoryOverride {
+  id            String      @id @default(uuid())
+  transactionId String      @unique
+  categoryName  String      @db.VarChar(255)
+  overriddenAt  DateTime    @default(now())
+  transaction   Transaction @relation(fields: [transactionId], references: [id])
+
+  @@map("transaction_category_overrides")
+}

@@ -1,0 +1,328 @@
+{
+  "version": "6.0",
+  "nxVersion": "19.8.14",
+  "deps": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "@prisma/client": "^5.14.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0",
+    "prisma": "^5.14.0",
+    "ts-node": "^10.9.0",
+    "nx": "^19.0.0",
+    "@nx/node": "^19.0.0",
+    "@nx/react": "^19.0.0",
+    "@nx/vite": "^19.0.0",
+    "@nx/jest": "^19.0.0",
+    "@nx/eslint": "^19.0.0",
+    "@nx/js": "^19.0.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  },
+  "pathMappings": {
+    "@c6/shared": [
+      "libs/shared/src/index.ts"
+    ],
+    "@c6/csv-parser": [
+      "libs/csv-parser/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".env.example",
+        "hash": "14766180641902859324"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "14456734497319351981"
+      },
+      {
+        "file": ".kiro/specs/c6-finance-dashboard/.config.kiro",
+        "hash": "16810064390591442024"
+      },
+      {
+        "file": ".kiro/specs/c6-finance-dashboard/design.md",
+        "hash": "16539863761663118108"
+      },
+      {
+        "file": ".kiro/specs/c6-finance-dashboard/requirements.md",
+        "hash": "7184941721100742895"
+      },
+      {
+        "file": ".kiro/specs/c6-finance-dashboard/tasks.md",
+        "hash": "10622723741698337756"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "5265871919894009"
+      },
+      {
+        "file": "docker-compose.prod.yml",
+        "hash": "17779282532079462988"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "6487399643454116770"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9894787809337442656"
+      },
+      {
+        "file": "nx.json",
+        "hash": "14317407484752024350"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "15601441062071836626"
+      },
+      {
+        "file": "package.json",
+        "hash": "10222381320922963608"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "2781198844383542322"
+      }
+    ],
+    "projectFileMap": {
+      "shared": [
+        {
+          "file": "libs/shared/jest.config.ts",
+          "hash": "17273612968926328163"
+        },
+        {
+          "file": "libs/shared/project.json",
+          "hash": "12955574009955363025"
+        },
+        {
+          "file": "libs/shared/src/index.ts",
+          "hash": "14753164341826307826"
+        },
+        {
+          "file": "libs/shared/src/types/category.ts",
+          "hash": "9364087310545139788"
+        },
+        {
+          "file": "libs/shared/src/types/import.ts",
+          "hash": "3012490304634916595"
+        },
+        {
+          "file": "libs/shared/src/types/transaction.ts",
+          "hash": "18186540839257450277"
+        },
+        {
+          "file": "libs/shared/tsconfig.json",
+          "hash": "18415648042420050626"
+        },
+        {
+          "file": "libs/shared/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ],
+      "csv-parser": [
+        {
+          "file": "libs/csv-parser/jest.config.ts",
+          "hash": "13083162868491381826"
+        },
+        {
+          "file": "libs/csv-parser/project.json",
+          "hash": "5073683341597898284"
+        },
+        {
+          "file": "libs/csv-parser/src/detector.spec.ts",
+          "hash": "7428308358268913839"
+        },
+        {
+          "file": "libs/csv-parser/src/detector.ts",
+          "hash": "469409046174198907"
+        },
+        {
+          "file": "libs/csv-parser/src/index.ts",
+          "hash": "1072954516748009116"
+        },
+        {
+          "file": "libs/csv-parser/src/invoice-parser.spec.ts",
+          "hash": "10197759283463102767"
+        },
+        {
+          "file": "libs/csv-parser/src/invoice-parser.ts",
+          "hash": "4499497421194252677"
+        },
+        {
+          "file": "libs/csv-parser/src/normalizer.spec.ts",
+          "hash": "10595255643267250615"
+        },
+        {
+          "file": "libs/csv-parser/src/normalizer.ts",
+          "hash": "188856941590732420"
+        },
+        {
+          "file": "libs/csv-parser/src/round-trip.spec.ts",
+          "hash": "14175976022354850621"
+        },
+        {
+          "file": "libs/csv-parser/src/statement-parser.spec.ts",
+          "hash": "5613069186727671839"
+        },
+        {
+          "file": "libs/csv-parser/src/statement-parser.ts",
+          "hash": "15076327601300957404"
+        },
+        {
+          "file": "libs/csv-parser/src/types.ts",
+          "hash": "1971057663261069605"
+        },
+        {
+          "file": "libs/csv-parser/tsconfig.json",
+          "hash": "6503755026651328191"
+        },
+        {
+          "file": "libs/csv-parser/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        },
+        {
+          "file": "libs/csv-parser/tsconfig.spec.json",
+          "hash": "16043666611988327597"
+        }
+      ],
+      "api": [
+        {
+          "file": "apps/api/Dockerfile",
+          "hash": "12976280152427380995"
+        },
+        {
+          "file": "apps/api/jest.config.ts",
+          "hash": "11236996806909307999"
+        },
+        {
+          "file": "apps/api/prisma/migrations/0001_initial/migration.sql",
+          "hash": "2554873381978033505"
+        },
+        {
+          "file": "apps/api/prisma/schema.prisma",
+          "hash": "9729616208618216764"
+        },
+        {
+          "file": "apps/api/prisma/seed.ts",
+          "hash": "4044322888333028492",
+          "deps": [
+            "npm:@prisma/client"
+          ]
+        },
+        {
+          "file": "apps/api/project.json",
+          "hash": "4401609377333390558"
+        },
+        {
+          "file": "apps/api/src/app.module.ts",
+          "hash": "15937859774147853337"
+        },
+        {
+          "file": "apps/api/src/imports/imports.controller.ts",
+          "hash": "11196518836719726680"
+        },
+        {
+          "file": "apps/api/src/imports/imports.module.ts",
+          "hash": "1715484070080838037"
+        },
+        {
+          "file": "apps/api/src/imports/imports.service.spec.ts",
+          "hash": "13748140974570785667"
+        },
+        {
+          "file": "apps/api/src/imports/imports.service.ts",
+          "hash": "12702231643942263450",
+          "deps": [
+            "csv-parser"
+          ]
+        },
+        {
+          "file": "apps/api/src/imports/imports.types.ts",
+          "hash": "14519605024831353590"
+        },
+        {
+          "file": "apps/api/src/main.ts",
+          "hash": "7825614155346970353"
+        },
+        {
+          "file": "apps/api/src/prisma/prisma.module.ts",
+          "hash": "10238961258611182846"
+        },
+        {
+          "file": "apps/api/src/prisma/prisma.service.ts",
+          "hash": "4488494652581606473",
+          "deps": [
+            "npm:@prisma/client"
+          ]
+        },
+        {
+          "file": "apps/api/tsconfig.app.json",
+          "hash": "1558509971940032459"
+        },
+        {
+          "file": "apps/api/tsconfig.json",
+          "hash": "11668861022830444694"
+        },
+        {
+          "file": "apps/api/tsconfig.spec.json",
+          "hash": "11324413802872256072"
+        }
+      ],
+      "web": [
+        {
+          "file": "apps/web/Dockerfile",
+          "hash": "8067675711619887985"
+        },
+        {
+          "file": "apps/web/index.html",
+          "hash": "16625685832120206257"
+        },
+        {
+          "file": "apps/web/nginx.conf",
+          "hash": "8998241111535090573"
+        },
+        {
+          "file": "apps/web/project.json",
+          "hash": "15354248079301065979"
+        },
+        {
+          "file": "apps/web/src/main.tsx",
+          "hash": "18055744536648393687",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/web/tsconfig.app.json",
+          "hash": "1412236171754753234"
+        },
+        {
+          "file": "apps/web/tsconfig.json",
+          "hash": "11687703298806616512"
+        },
+        {
+          "file": "apps/web/tsconfig.spec.json",
+          "hash": "10850681801909283814"
+        },
+        {
+          "file": "apps/web/vite.config.ts",
+          "hash": "3250611986613068143",
+          "deps": [
+            "npm:vite",
+            "npm:@nx/vite"
+          ]
+        }
+      ]
+    }
+  }
+}

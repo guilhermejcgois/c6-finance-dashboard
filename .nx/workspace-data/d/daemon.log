@@ -1,0 +1,193 @@
+[NX Daemon Server] - 2026-04-08T00:54:31.789Z - Started listening on: /tmp/86dcaa93994e4df83821/d.sock
+[NX Daemon Server] - 2026-04-08T00:54:31.823Z - [WATCHER]: Subscribed to changes within: /mnt/c/Projects/0/c6-finance-dashboard (native)
+[NX Daemon Server] - 2026-04-08T00:54:31.851Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T00:54:31.893Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T00:54:31.903Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T00:54:31.941Z - [REQUEST]: Responding to the client. Shutdown initiated
+[NX Daemon Server] - 2026-04-08T00:54:31.943Z - Done responding to the client Shutdown initiated
+[NX Daemon Server] - 2026-04-08T00:54:31.959Z - Handled FORCE_SHUTDOWN. Handling time: 0. Response time: 18.
+[NX Daemon Server] - 2026-04-08T00:54:32.010Z - [WATCHER]: Stopping the watcher for /mnt/c/Projects/0/c6-finance-dashboard (sources)
+[NX Daemon Server] - 2026-04-08T00:54:32.012Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T00:54:32.029Z - [WATCHER]: Stopping the watcher for /mnt/c/Projects/0/c6-finance-dashboard (outputs)
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+The plugin worker is exiting as it was not connected to within 5 seconds.
+[NX Daemon Server] - 2026-04-08T01:00:59.909Z - Started listening on: /tmp/86dcaa93994e4df83821/d.sock
+[NX Daemon Server] - 2026-04-08T01:01:00.025Z - [WATCHER]: Subscribed to changes within: /mnt/c/Projects/0/c6-finance-dashboard (native)
+[NX Daemon Server] - 2026-04-08T01:01:00.048Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:01:00.076Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:01:00.083Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:01:00.154Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T01:01:13.583Z - Time taken for 'Load Nx Plugin: /mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/plugins/package-json' 13376.529370999997ms
+[NX Daemon Server] - 2026-04-08T01:01:13.595Z - Time taken for 'Load Nx Plugin: /mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 13383.889133000004ms
+[NX Daemon Server] - 2026-04-08T01:01:28.817Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-04-08T01:01:28.818Z - [REQUEST]: 
+[NX Daemon Server] - 2026-04-08T01:01:28.819Z - [REQUEST]: 
+[NX Daemon Server] - 2026-04-08T01:01:28.852Z - Time taken for 'loadNxPlugins' 28621.340436ms
+[NX Daemon Server] - 2026-04-08T01:01:29.114Z - Time taken for 'build-project-configs' 158.03291600000375ms
+[NX Daemon Server] - 2026-04-08T01:01:33.882Z - [SYNC]: collect registered sync generators
+[NX Daemon Server] - 2026-04-08T01:01:33.974Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T01:01:33.981Z - Time taken for 'total for creating and serializing project graph' 33820.679787ms
+[NX Daemon Server] - 2026-04-08T01:01:33.995Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T01:01:33.997Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 33821. Response time: 23.
+[NX Daemon Server] - 2026-04-08T01:01:38.686Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:01:38.687Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:01:38.688Z - Handled HASH_TASKS. Handling time: 121. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:01:38.913Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:01:38.914Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:01:38.915Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 49. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:03:46.415Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:03:46.417Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:03:46.418Z - Handled RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:03:46.500Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:03:46.503Z - Done responding to the client handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:03:46.507Z - Handled RECORD_TASK_RUNS. Handling time: 25. Response time: 7.
+[NX Daemon Server] - 2026-04-08T01:03:46.642Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:03:46.644Z - Done responding to the client handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:03:46.648Z - Handled GET_FLAKY_TASKS. Handling time: 7. Response time: 5.
+[NX Daemon Server] - 2026-04-08T01:03:46.755Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T01:07:44.747Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:07:44.759Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:07:44.761Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:07:44.819Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T01:07:44.858Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T01:07:44.861Z - Time taken for 'total for creating and serializing project graph' 38.48649600002682ms
+[NX Daemon Server] - 2026-04-08T01:07:44.870Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T01:07:44.871Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 39. Response time: 13.
+[NX Daemon Server] - 2026-04-08T01:07:48.818Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:07:48.819Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:07:48.819Z - Handled HASH_TASKS. Handling time: 53. Response time: 1.
+[NX Daemon Server] - 2026-04-08T01:07:48.952Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:07:48.953Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:07:48.953Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 2. Response time: 1.
+[NX Daemon Server] - 2026-04-08T01:10:35.167Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:10:35.169Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:10:35.170Z - Handled RECORD_OUTPUTS_HASH. Handling time: 1. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:10:35.245Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:10:35.246Z - Done responding to the client handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:10:35.247Z - Handled RECORD_TASK_RUNS. Handling time: 12. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:10:35.310Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:10:35.312Z - Done responding to the client handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:10:35.313Z - Handled GET_FLAKY_TASKS. Handling time: 5. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:10:35.426Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T01:13:32.413Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:13:32.425Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:13:32.427Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:13:32.495Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T01:13:32.527Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T01:13:32.532Z - Time taken for 'total for creating and serializing project graph' 32.78516700002365ms
+[NX Daemon Server] - 2026-04-08T01:13:32.541Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T01:13:32.542Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 33. Response time: 15.
+[NX Daemon Server] - 2026-04-08T01:13:38.025Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:13:38.027Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:13:38.028Z - Handled HASH_TASKS. Handling time: 124. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:13:38.256Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:13:38.258Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:13:38.258Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 6. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:15:26.800Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:15:26.815Z - Established a connection. Number of open connections: 3
+[NX Daemon Server] - 2026-04-08T01:15:26.817Z - Closed a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:15:26.892Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T01:15:26.931Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T01:15:26.940Z - Time taken for 'total for creating and serializing project graph' 38.47065900010057ms
+[NX Daemon Server] - 2026-04-08T01:15:26.967Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T01:15:26.968Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 38. Response time: 38.
+[NX Daemon Server] - 2026-04-08T01:15:32.760Z - [REQUEST]: Responding to the client. handleHashTasks
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:966:11)
+    at Socket._write (node:net:978:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at /mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+[NX Daemon Server] - 2026-04-08T01:15:32.766Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:15:32.768Z - Socket error
+Error: write EPIPE
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:966:11)
+    at Socket._write (node:net:978:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at /mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/daemon/server/shutdown-utils.js:73:16
+    at new Promise (<anonymous>)
+    at respondToClient (/mnt/c/Projects/0/c6-finance-dashboard/node_modules/nx/src/daemon/server/shutdown-utils.js:69:12) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+[NX Daemon Server] - 2026-04-08T01:15:32.770Z - Handled HASH_TASKS. Handling time: 112. Response time: 10.
+[NX Daemon Server] - 2026-04-08T01:15:32.772Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:16:37.179Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:16:37.181Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:16:37.183Z - Handled RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 4.
+[NX Daemon Server] - 2026-04-08T01:16:37.254Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:16:37.255Z - Done responding to the client handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:16:37.256Z - Handled RECORD_TASK_RUNS. Handling time: 12. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:16:37.311Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:16:37.312Z - Done responding to the client handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:16:37.313Z - Handled GET_FLAKY_TASKS. Handling time: 5. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:16:37.402Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T01:18:03.937Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:18:03.949Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T01:24:40.560Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:24:40.570Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T01:24:40.572Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T01:24:40.623Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T01:24:40.654Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T01:24:40.657Z - Time taken for 'total for creating and serializing project graph' 31.21599099994637ms
+[NX Daemon Server] - 2026-04-08T01:24:40.666Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T01:24:40.667Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 32. Response time: 13.
+[NX Daemon Server] - 2026-04-08T01:24:45.312Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:24:45.314Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T01:24:45.315Z - Handled HASH_TASKS. Handling time: 94. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:24:45.509Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:24:45.510Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T01:24:45.511Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 4. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:27:40.106Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:27:40.108Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-04-08T01:27:40.108Z - Handled RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:27:40.223Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:27:40.224Z - Done responding to the client handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T01:27:40.225Z - Handled RECORD_TASK_RUNS. Handling time: 24. Response time: 3.
+[NX Daemon Server] - 2026-04-08T01:27:40.291Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:27:40.292Z - Done responding to the client handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T01:27:40.293Z - Handled GET_FLAKY_TASKS. Handling time: 5. Response time: 2.
+[NX Daemon Server] - 2026-04-08T01:27:40.398Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T10:02:36.744Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T10:02:36.768Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-04-08T10:02:36.773Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-04-08T10:02:36.854Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-04-08T10:02:36.885Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-04-08T10:02:36.898Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-04-08T10:02:36.899Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 34. Response time: 14.
+[NX Daemon Server] - 2026-04-08T10:02:36.902Z - Time taken for 'total for creating and serializing project graph' 31.404370998963714ms
+[NX Daemon Server] - 2026-04-08T10:02:40.573Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-04-08T10:02:40.577Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-04-08T10:02:40.580Z - Handled HASH_TASKS. Handling time: 122. Response time: 7.
+[NX Daemon Server] - 2026-04-08T10:02:40.767Z - [REQUEST]: Responding to the client. handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T10:02:40.768Z - Done responding to the client handleGetEstimatedTaskTimings
+[NX Daemon Server] - 2026-04-08T10:02:40.769Z - Handled GET_ESTIMATED_TASK_TIMINGS. Handling time: 7. Response time: 2.
+[NX Daemon Server] - 2026-04-08T10:03:25.857Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-04-08T10:03:25.859Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-04-08T10:03:25.860Z - Handled RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 3.
+[NX Daemon Server] - 2026-04-08T10:03:25.915Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T10:03:25.915Z - Done responding to the client handleRecordTaskRuns
+[NX Daemon Server] - 2026-04-08T10:03:25.916Z - Handled RECORD_TASK_RUNS. Handling time: 10. Response time: 1.
+[NX Daemon Server] - 2026-04-08T10:03:25.951Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T10:03:25.952Z - Done responding to the client handleGetFlakyTasks
+[NX Daemon Server] - 2026-04-08T10:03:25.952Z - Handled GET_FLAKY_TASKS. Handling time: 3. Response time: 1.
+[NX Daemon Server] - 2026-04-08T10:03:26.015Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2026-04-08T23:37:03.491Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-04-08T23:58:32.702Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-04-08T23:58:32.726Z - [WATCHER]: Stopping the watcher for /mnt/c/Projects/0/c6-finance-dashboard (sources)
+[NX Daemon Server] - 2026-04-08T23:58:32.741Z - [WATCHER]: Stopping the watcher for /mnt/c/Projects/0/c6-finance-dashboard (outputs)
